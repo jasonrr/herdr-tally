@@ -6,7 +6,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-[ -x bin/tally ] || { echo "build bin/tally first (see CLAUDE.md)"; exit 1; }
+[ -x bin/tally ] || { echo "build bin/tally first (see AGENTS.md)"; exit 1; }
 command -v vhs  >/dev/null || { echo "need vhs: brew install vhs"; exit 1; }
 command -v tmux >/dev/null || { echo "need tmux: brew install tmux"; exit 1; }
 

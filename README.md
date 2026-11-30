@@ -332,7 +332,7 @@ cargo clippy && cargo fmt --check
 ```
 
 Architecture notes, invariants (the store key format is frozen), and the herdr
-integration gotchas live in [`CLAUDE.md`](CLAUDE.md). Read it before changing the
+integration gotchas live in [`AGENTS.md`](AGENTS.md). Read it before changing the
 store — the on-disk key hashes the project path, so "fixing" it orphans everyone's
 data.
 

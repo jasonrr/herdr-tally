@@ -29,7 +29,7 @@ nohup bash scripts/verify-herdr.sh --bounce > /tmp/verify-herdr.log 2>&1 &
 ```
 
 `RESULT: PASS` → tally is fine on this version. On PASS, update the
-`verified live against herdr X` pin in `CLAUDE.md`.
+`verified live against herdr X` pin in `AGENTS.md`.
 
 ## Gotchas this encodes (don't re-learn them)
 
@@ -43,6 +43,6 @@ nohup bash scripts/verify-herdr.sh --bounce > /tmp/verify-herdr.log 2>&1 &
 | Focus in herdr | No focus-by-id; `pane zoom --on/--off` is the primitive. |
 
 ## What it does NOT cover
-The non-pane gotchas in `CLAUDE.md` (cwd derivation from `$HERDR_PLUGIN_CONTEXT_JSON`,
+The non-pane gotchas in `AGENTS.md` (cwd derivation from `$HERDR_PLUGIN_CONTEXT_JSON`,
 launchd bare-PATH, `worktree.created` events). Nothing in the 0.7.x line has
 touched those, but a major herdr bump warrants re-reading that section by hand.
